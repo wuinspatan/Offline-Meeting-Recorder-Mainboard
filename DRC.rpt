@@ -1,0 +1,573 @@
+** Drc report for Offline Meeting Recorder_Main_Board.kicad_pcb **
+** Created on 2026-12-14T15:53:22 **
+** Report includes: Errors **
+
+** Found 175 DRC violations **
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(110.2500 mm, 109.0475 mm): Track [/GPIO05] on In1.Cu, length 16.4393 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.3132 mm, 105.9843 mm): Track [/GPIO05] on In1.Cu, length 4.3320 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(110.2500 mm, 125.4868 mm): Track [/GPIO05] on In1.Cu, length 0.7258 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.3132 mm, 105.4000 mm): Track [/GPIO05] on In1.Cu, length 0.5843 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.2632 mm, 105.3500 mm): Track [/GPIO05] on In1.Cu, length 0.0707 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.9116 mm, 109.2719 mm): Track [/GPIO06] on In1.Cu, length 3.3202 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.9500 mm, 109.3103 mm): Track [/GPIO06] on In1.Cu, length 0.0544 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.9116 mm, 105.9517 mm): Track [/GPIO06] on In1.Cu, length 0.0023 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.9500 mm, 121.8868 mm): Track [/GPIO06] on In1.Cu, length 12.5765 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(118.4132 mm, 126.3500 mm): Track [/GPIO06] on In1.Cu, length 6.3119 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(117.3132 mm, 104.6060 mm): Track [/SCL] on In1.Cu, length 1.2374 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(117.3132 mm, 105.1500 mm): Track [/SCL] on In1.Cu, length 0.5440 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(117.0132 mm, 105.4500 mm): Track [/SCL] on In1.Cu, length 0.4243 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(116.6628 mm, 108.2504 mm): Track [/SCL] on In1.Cu, length 0.4956 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(114.5116 mm, 108.2504 mm): Track [/SCL] on In1.Cu, length 2.1512 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(117.0132 mm, 107.9000 mm): Track [/SCL] on In1.Cu, length 2.4500 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(114.9000 mm, 89.1000 mm): Track [/VOUT_3V3] on In1.Cu, length 4.1000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(109.8500 mm, 94.1500 mm): Track [/VOUT_3V3] on In1.Cu, length 7.1418 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(120.9000 mm, 87.6000 mm): Track [/VDD_HP1.1V] on In1.Cu, length 7.1000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(121.0500 mm, 87.7500 mm): Track [/VDD_HP1.1V] on In1.Cu, length 0.2121 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.8000 mm, 87.6000 mm): Track [/VDD_HP1.1V] on In1.Cu, length 1.8738 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(119.2632 mm, 93.6500 mm): Track [/VDDO_PSRAM] on In1.Cu, length 0.1414 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(117.8132 mm, 92.2000 mm): Track [/VDDO_PSRAM] on In1.Cu, length 1.8132 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(116.0000 mm, 92.2000 mm): Track [/VDDO_PSRAM] on In1.Cu, length 0.4950 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(119.1632 mm, 93.5500 mm): Track [/VDDO_PSRAM] on In1.Cu, length 1.9092 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(97.8500 mm, 69.2500 mm): Track [/VDD_MIC] on In1.Cu, length 2.9500 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(136.6500 mm, 134.9000 mm): Track [/VDD_MIC] on In1.Cu, length 1.8031 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(97.8500 mm, 66.3000 mm): Track [/VDD_MIC] on In1.Cu, length 1.3662 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(136.8915 mm, 64.8500 mm): Track [/VDD_MIC] on In1.Cu, length 4.6609 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(137.7000 mm, 64.8500 mm): Track [/VDD_MIC] on In1.Cu, length 0.8085 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(135.3750 mm, 133.6250 mm): Track [/VDD_MIC] on In1.Cu, length 3.9000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(99.5197 mm, 131.0303 mm): Track [/VDD_MIC] on In1.Cu, length 0.0607 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(96.7233 mm, 133.8267 mm): Track [/VDD_MIC] on In1.Cu, length 3.9546 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(91.5632 mm, 103.0500 mm): Track [/CHIP_PU] on In1.Cu, length 1.9799 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(92.9632 mm, 104.4500 mm): Track [/CHIP_PU] on In1.Cu, length 17.9000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(116.4132 mm, 93.8500 mm): Track [/GPIO35] on In1.Cu, length 2.7577 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(114.4632 mm, 95.8000 mm): Track [/GPIO35] on In1.Cu, length 22.3000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(92.1632 mm, 95.8000 mm): Track [/GPIO35] on In1.Cu, length 0.9192 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(140.4832 mm, 95.7400 mm): Track [/SDA] on In1.Cu, length 2.0100 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(117.4132 mm, 105.6500 mm): Track [/SDA] on In1.Cu, length 0.6010 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(116.7632 mm, 109.0500 mm): Track [/SDA] on In1.Cu, length 0.9192 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(128.9132 mm, 105.3000 mm): Track [/SDA] on In1.Cu, length 11.0000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(114.5382 mm, 109.0500 mm): Track [/SDA] on In1.Cu, length 2.2250 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(117.4132 mm, 108.4000 mm): Track [/SDA] on In1.Cu, length 2.7500 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(138.4732 mm, 95.7400 mm): Track [/SDA] on In1.Cu, length 13.5199 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(117.9132 mm, 105.3000 mm): Track [/SDA] on In1.Cu, length 0.1061 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(130.9632 mm, 102.3250 mm): Track [/FLASH_CS] on In1.Cu, length 3.3588 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(128.5882 mm, 104.7000 mm): Track [/FLASH_CS] on In1.Cu, length 5.6750 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.7353 mm, 102.5948 mm): Track [/FLASH_Q] on In1.Cu, length 0.1200 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(127.6132 mm, 103.8000 mm): Track [/FLASH_Q] on In1.Cu, length 5.0000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.6163 mm, 102.1363 mm): Track [/FLASH_Q] on In1.Cu, length 0.1684 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(128.8526 mm, 102.5606 mm): Track [/FLASH_Q] on In1.Cu, length 0.1200 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(130.3632 mm, 101.0500 mm): Track [/FLASH_Q] on In1.Cu, length 1.0563 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(128.7677 mm, 102.6455 mm): Track [/FLASH_Q] on In1.Cu, length 0.2111 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.3111 mm, 102.6797 mm): Track [/FLASH_Q] on In1.Cu, length 0.1684 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(128.6185 mm, 102.7947 mm): Track [/FLASH_Q] on In1.Cu, length 1.4217 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.5656 mm, 102.4251 mm): Track (arc) [/FLASH_Q] on In1.Cu, length 0.3770 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.7860 mm, 101.9666 mm): Track (arc) [/FLASH_Q] on In1.Cu, length 0.3769 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.0223 mm, 102.7303 mm): Track (arc) [/FLASH_Q] on In1.Cu, length 0.3770 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.4808 mm, 102.5100 mm): Track (arc) [/FLASH_Q] on In1.Cu, length 0.3770 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.7632 mm, 99.8450 mm): Track [/FLASH_WP] on In1.Cu, length 0.6550 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(123.7632 mm, 103.4000 mm): Track [/FLASH_WP] on In1.Cu, length 0.4950 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.8132 mm, 99.7950 mm): Track [/FLASH_WP] on In1.Cu, length 0.0707 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(129.7632 mm, 100.5000 mm): Track [/FLASH_WP] on In1.Cu, length 4.1012 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(126.8632 mm, 103.4000 mm): Track [/FLASH_WP] on In1.Cu, length 3.1000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(122.8132 mm, 97.4500 mm): Track [/CSI_REXT] on In1.Cu, length 3.8000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(126.6132 mm, 97.4500 mm): Track [/CSI_REXT] on In1.Cu, length 1.8385 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(127.9132 mm, 96.1500 mm): Track [/CSI_REXT] on In1.Cu, length 2.1000 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(106.4632 mm, 111.9250 mm): Track [/GPIO01] on In1.Cu, length 0.0250 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(112.2389 mm, 106.1493 mm): Track [/GPIO01] on In1.Cu, length 8.1681 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(112.2389 mm, 105.6257 mm): Track [/GPIO01] on In1.Cu, length 0.5235 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(118.1882 mm, 102.6679 mm): Track [/SCL] on In1.Cu, length 1.0631 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(136.2632 mm, 94.5000 mm): Track [/SCL] on In1.Cu, length 5.3740 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(141.7832 mm, 94.5000 mm): Track [/SCL] on In1.Cu, length 5.5200 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(132.4632 mm, 98.3000 mm): Track [/SCL] on In1.Cu, length 9.9071 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(143.0232 mm, 95.7400 mm): Track [/SCL] on In1.Cu, length 1.7536 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(122.5561 mm, 98.3000 mm): Track [/SCL] on In1.Cu, length 6.1771 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(111.9382 mm, 105.1000 mm): Track [/GPIO04] on In1.Cu, length 16.1250 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(95.8132 mm, 105.1000 mm): Track [/GPIO04] on In1.Cu, length 6.2225 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(113.2882 mm, 103.7500 mm): Track [/GPIO04] on In1.Cu, length 1.9092 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(114.3632 mm, 103.0000 mm): Track [/GPIO07] on In1.Cu, length 1.7678 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(132.1632 mm, 98.0000 mm): Track [/GPIO07] on In1.Cu, length 5.5154 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(139.5832 mm, 94.1000 mm): Track [/GPIO07] on In1.Cu, length 1.2728 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(118.6818 mm, 101.7500 mm): Track [/GPIO07] on In1.Cu, length 5.3033 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(115.6132 mm, 101.7500 mm): Track [/GPIO07] on In1.Cu, length 3.0686 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(122.4318 mm, 98.0000 mm): Track [/GPIO07] on In1.Cu, length 9.7314 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(114.3132 mm, 103.7000 mm): Track [/GPIO07] on In1.Cu, length 0.0707 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(114.3632 mm, 103.6500 mm): Track [/GPIO07] on In1.Cu, length 0.6500 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(136.0632 mm, 94.1000 mm): Track [/GPIO07] on In1.Cu, length 3.5200 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(132.7132 mm, 98.7000 mm): Track [/GPIO18] on In1.Cu, length 8.7500 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(123.9632 mm, 98.7000 mm): Track [/GPIO18] on In1.Cu, length 7.0711 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(138.0632 mm, 95.1000 mm): Track [/GPIO18] on In1.Cu, length 1.7500 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(136.3132 mm, 95.1000 mm): Track [/GPIO18] on In1.Cu, length 5.0912 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(138.0632 mm, 97.2500 mm): Track [/USB_EN] on In1.Cu, length 13.3643 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(128.6132 mm, 106.7000 mm): Track [/USB_EN] on In1.Cu, length 9.9500 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(132.5132 mm, 96.5000 mm): Track [/GPOUT] on In1.Cu, length 8.2590 mm
+[items_not_allowed]: Items not allowed (rule 'In1 = GND plane only')
+    Rule: In1 = GND plane only; error
+    @(138.3532 mm, 90.6600 mm): Track [/GPOUT] on In1.Cu, length 2.1300 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(113.6493 mm, 92.9507 mm): Via [/VDDO_3] on F.Cu - B.Cu
+    @(113.4422 mm, 93.4507 mm): Track [/GPIO13] on B.Cu, length 0.7768 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(132.1632 mm, 98.0000 mm): Track [/GPIO07] on In1.Cu, length 5.5154 mm
+    @(132.4632 mm, 98.3000 mm): Track [/SCL] on In1.Cu, length 9.9071 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6632 mm, 101.6750 mm): Track [/XTAL_N] on F.Cu, length 0.9899 mm
+    @(107.6632 mm, 101.9750 mm): Track [/XTAL_P] on F.Cu, length 3.1515 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(132.4632 mm, 98.3000 mm): Track [/SCL] on In1.Cu, length 9.9071 mm
+    @(122.4318 mm, 98.0000 mm): Track [/GPIO07] on In1.Cu, length 9.7314 mm
+[clearance]: Clearance violation (netclass 'Power' clearance 0.2000 mm; actual 0.1302 mm)
+    Rule: netclass 'Power'; error
+    @(113.9132 mm, 105.9500 mm): Via [/GPIO06] on F.Cu - B.Cu
+    @(114.4882 mm, 105.5000 mm): Via [/VOUT_3V3] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.8132 mm, 97.4500 mm): Via [/CSI_REXT] on F.Cu - B.Cu
+    @(122.4318 mm, 98.0000 mm): Track [/GPIO07] on In1.Cu, length 9.7314 mm
+[clearance]: Clearance violation (netclass 'Power' clearance 0.2000 mm; actual 0.1302 mm)
+    Rule: netclass 'Power'; error
+    @(113.9132 mm, 105.9500 mm): Via [/GPIO06] on F.Cu - B.Cu
+    @(114.4882 mm, 105.5000 mm): Via [/VOUT_3V3] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Power' clearance 0.2000 mm; actual 0.1302 mm)
+    Rule: netclass 'Power'; error
+    @(113.9132 mm, 105.9500 mm): Via [/GPIO06] on F.Cu - B.Cu
+    @(114.4882 mm, 105.5000 mm): Via [/VOUT_3V3] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Power' clearance 0.2000 mm; actual 0.1302 mm)
+    Rule: netclass 'Power'; error
+    @(113.9132 mm, 105.9500 mm): Via [/GPIO06] on F.Cu - B.Cu
+    @(114.4882 mm, 105.5000 mm): Via [/VOUT_3V3] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(125.6532 mm, 98.5250 mm): Pad 5 [/FLASH_D] of U10 on F.Cu
+    @(124.3282 mm, 99.0107 mm): Track [/DSI_REXT] on F.Cu, length 0.6991 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(124.3282 mm, 98.3117 mm): Track [/DSI_REXT] on F.Cu, length 0.7943 mm
+    @(125.6532 mm, 98.5250 mm): Pad 5 [/FLASH_D] of U10 on F.Cu
+[clearance]: Clearance violation (netclass 'Power' clearance 0.2000 mm; actual 0.1385 mm)
+    Rule: netclass 'Power'; error
+    @(118.0132 mm, 106.2000 mm): Via [/GPIO14] on F.Cu - B.Cu
+    @(120.5632 mm, 109.4500 mm): Track [/VDD_HP1.1V] on B.Cu, length 3.8891 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(122.5561 mm, 103.2000 mm): Track [/VDDO_FLASH] on B.Cu, length 1.5203 mm
+    @(123.4132 mm, 103.0500 mm): Via [/FLASH_WP] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(79.2132 mm, 102.5500 mm): Track [/GPIO11] on In2.Cu, length 12.5571 mm
+    @(91.5632 mm, 103.0500 mm): Via [/CHIP_PU] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(91.7703 mm, 102.5500 mm): Track [/GPIO11] on In2.Cu, length 0.5657 mm
+    @(91.5632 mm, 103.0500 mm): Via [/CHIP_PU] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Power' clearance 0.2000 mm; actual 0.1828 mm)
+    Rule: netclass 'Power'; error
+    @(109.8632 mm, 105.2750 mm): Track [/ESP_VBAT] on F.Cu, length 2.1213 mm
+    @(109.2632 mm, 104.6250 mm): Pad 2 [/VOUT_3V3] of C13 on F.Cu
+[clearance]: Clearance violation (netclass 'Power' clearance 0.2000 mm; actual 0.1578 mm)
+    Rule: netclass 'Power'; error
+    @(109.8632 mm, 104.6993 mm): Track [/ESP_VBAT] on F.Cu, length 0.5757 mm
+    @(109.2632 mm, 104.6250 mm): Track [/VOUT_3V3] on F.Cu, length 0.2500 mm
+[clearance]: Clearance violation (netclass 'Power' clearance 0.2000 mm; actual 0.1385 mm)
+    Rule: netclass 'Power'; error
+    @(117.8132 mm, 106.7000 mm): Track [/VDD_HP1.1V] on B.Cu, length 0.0071 mm
+    @(118.0132 mm, 106.2000 mm): Via [/GPIO14] on F.Cu - B.Cu
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(109.2632 mm, 104.6250 mm): Track [/VOUT_3V3] on F.Cu, length 0.2500 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(112.4625 mm, 86.1375 mm): Track [/VOUT_3V3] on F.Cu, length 4.5250 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(108.5632 mm, 98.0000 mm): Track [/VOUT_3V3] on F.Cu, length 0.9899 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(125.6532 mm, 102.3250 mm): Track [/VOUT_3V3] on F.Cu, length 0.5100 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(126.1632 mm, 102.3250 mm): Track [/VOUT_3V3] on F.Cu, length 2.3335 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(111.5125 mm, 87.0875 mm): Track [/VOUT_3V3] on F.Cu, length 1.3435 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(107.4500 mm, 94.5500 mm): Track [/VOUT_3V3] on F.Cu, length 1.0632 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(105.4625 mm, 87.2125 mm): Track [/VOUT_3V3] on F.Cu, length 0.2828 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(117.1632 mm, 109.1000 mm): Track [/VOUT_3V3] on F.Cu, length 1.6500 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(109.2632 mm, 95.3000 mm): Track [/VOUT_3V3] on F.Cu, length 0.5632 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(108.5632 mm, 96.0000 mm): Track [/VOUT_3V3] on F.Cu, length 2.0000 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(117.8382 mm, 93.3750 mm): Track [/VOUT_3V3] on F.Cu, length 0.4596 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(104.5625 mm, 91.6625 mm): Track [/VOUT_3V3] on F.Cu, length 4.0835 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(105.4625 mm, 85.5875 mm): Track [/VOUT_3V3] on F.Cu, length 1.6250 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(118.1632 mm, 93.0500 mm): Track [/VOUT_3V3] on F.Cu, length 1.3750 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(105.3125 mm, 87.4625 mm): Track [/VOUT_3V3] on F.Cu, length 3.4500 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(108.5132 mm, 94.5500 mm): Track [/VOUT_3V3] on F.Cu, length 1.0607 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(105.3125 mm, 90.9125 mm): Track [/VOUT_3V3] on F.Cu, length 1.0607 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(127.8632 mm, 104.0250 mm): Track [/VOUT_3V3] on F.Cu, length 0.0707 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(119.0000 mm, 90.8382 mm): Track [/VOUT_3V3] on F.Cu, length 1.7382 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(109.2632 mm, 98.7000 mm): Track [/VOUT_3V3] on F.Cu, length 0.6500 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(109.2632 mm, 95.3000 mm): Track [/VOUT_3V3] on F.Cu, length 0.9899 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(109.2632 mm, 94.7368 mm): Track [/VOUT_3V3] on F.Cu, length 0.8299 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(105.4625 mm, 85.5875 mm): Track [/VOUT_3V3] on F.Cu, length 2.1213 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(115.5382 mm, 110.8750 mm): Track [/VOUT_3V3] on F.Cu, length 0.9546 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(116.2132 mm, 108.1500 mm): Track [/VOUT_3V3] on F.Cu, length 1.3435 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(118.8132 mm, 109.1000 mm): Track [/VOUT_3V3] on F.Cu, length 0.6010 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(127.8632 mm, 105.6250 mm): Track [/VOUT_3V3] on F.Cu, length 1.6000 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(101.1625 mm, 91.6625 mm): Track [/VOUT_3V3] on F.Cu, length 3.4000 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(118.1632 mm, 91.6750 mm): Track [/VOUT_3V3] on F.Cu, length 1.1834 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(105.2625 mm, 87.4125 mm): Track [/VOUT_3V3] on F.Cu, length 0.0707 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(116.3382 mm, 108.1500 mm): Track [/VOUT_3V3] on F.Cu, length 0.1250 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(106.9625 mm, 87.0875 mm): Track [/VOUT_3V3] on F.Cu, length 4.5500 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(114.4882 mm, 105.5000 mm): Track [/VOUT_3V3] on B.Cu, length 0.1061 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(114.5632 mm, 107.4536 mm): Track [/VOUT_3V3] on B.Cu, length 0.8132 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(115.1382 mm, 110.4750 mm): Track [/VOUT_3V3] on B.Cu, length 0.5657 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(114.5632 mm, 105.5750 mm): Track [/VOUT_3V3] on B.Cu, length 1.8786 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(115.1382 mm, 108.0286 mm): Track [/VOUT_3V3] on B.Cu, length 2.4464 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(114.9000 mm, 89.1000 mm): Track [/VOUT_3V3] on In1.Cu, length 4.1000 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(109.8500 mm, 94.1500 mm): Track [/VOUT_3V3] on In1.Cu, length 7.1418 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(107.5375 mm, 92.9375 mm): Track [/VDD_HP1.1V] on F.Cu, length 0.7000 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(129.7632 mm, 108.7000 mm): Track [/VDD_HP1.1V] on F.Cu, length 4.0250 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(121.0500 mm, 87.7500 mm): Track [/VDD_HP1.1V] on F.Cu, length 1.1368 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(109.2632 mm, 97.4250 mm): Track [/VDD_HP1.1V] on F.Cu, length 1.7854 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(109.2632 mm, 97.0068 mm): Track [/VDD_HP1.1V] on F.Cu, length 0.4182 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(131.9632 mm, 110.9000 mm): Track [/VDD_HP1.1V] on F.Cu, length 3.1113 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(120.9882 mm, 106.2500 mm): Track [/VDD_HP1.1V] on F.Cu, length 0.1768 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(131.9632 mm, 112.4750 mm): Track [/VDD_HP1.1V] on F.Cu, length 1.5750 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(125.7382 mm, 108.7000 mm): Track [/VDD_HP1.1V] on F.Cu, length 0.9546 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(121.4632 mm, 89.3000 mm): Track [/VDD_HP1.1V] on F.Cu, length 0.9250 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(121.0500 mm, 88.8868 mm): Track [/VDD_HP1.1V] on F.Cu, length 0.5844 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(106.2625 mm, 91.6625 mm): Track [/VDD_HP1.1V] on F.Cu, length 1.8031 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(117.8132 mm, 106.7000 mm): Track [/VDD_HP1.1V] on B.Cu, length 0.0071 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(120.5632 mm, 109.4500 mm): Track [/VDD_HP1.1V] on B.Cu, length 3.8891 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(120.9000 mm, 87.6000 mm): Track [/VDD_HP1.1V] on In1.Cu, length 7.1000 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(121.0500 mm, 87.7500 mm): Track [/VDD_HP1.1V] on In1.Cu, length 0.2121 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(113.8000 mm, 87.6000 mm): Track [/VDD_HP1.1V] on In1.Cu, length 1.8738 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(107.5375 mm, 95.6993 mm): Track [/VDD_HP1.1V] on In2.Cu, length 4.2260 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(112.4750 mm, 88.9250 mm): Track [/VDD_HP1.1V] on In2.Cu, length 0.6551 mm
+[track_width]: Track width (rule 'Power min width' min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Power min width; error
+    @(107.5375 mm, 93.6375 mm): Track [/VDD_HP1.1V] on In2.Cu, length 2.0618 mm
+
+** Found 3 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.2632 mm, 102.8750 mm): Track [/VOUT_3V3] on F.Cu, length 0.4750 mm
+    @(111.0382 mm, 101.1250 mm): Track [/VOUT_3V3] on F.Cu, length 0.7000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.2632 mm, 102.8750 mm): Track [/VOUT_3V3] on F.Cu, length 0.4750 mm
+    @(115.0382 mm, 104.4250 mm): Track [/VOUT_3V3] on F.Cu, length 0.5250 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.8000 mm, 88.5000 mm): Pad 1 [/VDDO_PSRAM] of C31 on F.Cu
+    @(114.7625 mm, 90.2625 mm): Track [/VDDO_PSRAM] on F.Cu, length 0.2882 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
